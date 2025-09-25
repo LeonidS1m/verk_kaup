@@ -1,0 +1,255 @@
+/* Обнуление отступов и box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Базовые стили */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background-color: #0d47a1; /* насыщенный синий */
+    color: #ffffff;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.logo img {
+    height: 50px;
+    margin-right: 12px;
+    filter: drop-shadow(1px 1px 1px rgba(0,0,0,0.3));
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+}
+
+.icons img.icon {
+    width: 28px;
+    height: 28px;
+    margin-left: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.icons img.icon:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 5px #ffeb3b);
+}
+
+/* ---------- NAVIGATION ---------- */
+nav {
+    background-color: #1565c0; /* чуть светлее синего */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 12px 40px;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #e3f2fd;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    background-color: #ffca28;
+    color: #0d47a1;
+    outline: none;
+}
+
+/* ---------- INTRO ---------- */
+.intro {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(21, 101, 192, 0.3);
+    text-align: center;
+}
+
+.intro h2 {
+    font-size: 2.2rem;
+    color: #0d47a1;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ---------- PRODUCTS ---------- */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto 60px;
+    padding: 0 30px;
+}
+
+.product {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 25px 20px 30px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: default;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.product h3 {
+    font-size: 1.3rem;
+    color: #0d47a1;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.product p {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #212121;
+}
+
+.btn {
+    background-color: #ffca28;
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 25px;
+    border-radius: 30px;
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 202, 40, 0.5);
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: #fbc02d;
+    color: #002171;
+    box-shadow: 0 8px 25px rgba(251, 192, 45, 0.8);
+    outline: none;
+}
+
+/* Кнопка заглушка - disabled */
+.btn.disabled {
+    background-color: #ccc;
+    color: #888;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: #0d47a1;
+    color: #dbe9ff;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9rem;
+    user-select: none;
+    box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.15);
+    margin-top: 50px;
+}
+
+.footer-nav {
+    margin-bottom: 10px;
+}
+
+.footer-nav a {
+    color: #bbdefb;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #ffca28;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 768px) {
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 20px;
+    }
+
+    .product img {
+        max-height: 140px;
+    }
+
+    .intro {
+        margin: 20px 15px;
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .products {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+    }
+}

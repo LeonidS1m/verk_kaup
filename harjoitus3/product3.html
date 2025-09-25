@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mekaaninen näppäimistö RGB – PixelZone</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="img/logo.png" alt="PixelZone logo" />
+        <h1>PixelZone</h1>
+    </div>
+    <div class="icons">
+        <img src="img/search.png" alt="Haku" class="icon" />
+        <img src="img/cart.png" alt="Ostoskori" class="icon" />
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Etusivu</a></li>
+        <li><a href="#">Kategoriat</a></li>
+        <li><a href="#">Tietoa meistä</a></li>
+        <li><a href="#">Yhteystiedot</a></li>
+        <li><a href="#">Kirjaudu sisään</a></li>
+    </ul>
+</nav>
+
+<main class="product-detail" style="max-width: 900px; margin: 30px auto; padding: 20px; background: white; border-radius: 8px;">
+    <h2>Mekaaninen näppäimistö RGB</h2>
+
+    <!-- Картинки товара -->
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-bottom: 20px;">
+        <img src="img/keyboard.jpg" alt="Mekaaninen näppäimistö RGB" style="max-width: 300px; border-radius: 8px;" />
+        <img src="img/keyboard-large1.jpg" alt="Mekaaninen näppäimistö RGB valaistus" style="max-width: 300px; border-radius: 8px;" />
+    </div>
+
+    <!-- Описание -->
+    <section>
+        <h3>Lisätiedot</h3>
+        <ul>
+            <li>Materiaalit: Alumiinirunko ja ABS-muoviset näppäimet</li>
+            <li>Valmistusmaa: Suomi</li>
+            <li>Koko: Täysikokoinen, 104 näppäintä</li>
+            <li>RGB-valaistus, säädettävät efektit</li>
+            <li>Mekaaniset Cherry MX -kytkimet</li>
+        </ul>
+    </section>
+
+    <!-- Ostolomake -->
+    <section style="margin-top: 20px;">
+        <form action="#" method="post">
+            <label for="quantity">Määrä:</label>
+            <input type="number" id="quantity" name="quantity" value="1" min="1" max="10" style="width: 60px; margin-left: 10px;" />
+            <button type="submit" style="margin-left: 15px;">Osta - 79,90 €</button>
+        </form>
+    </section>
+
+    <!-- Arvostelut -->
+    <section style="margin-top: 40px;">
+        <h3>Arvostelut</h3>
+        <article style="background: #f9f9f9; padding: 15px; border-radius: 5px; margin-bottom: 15px;">
+            <p><strong>Janne:</strong> Loistava näppäimistö, näppäimet tuntuvat hyvältä ja valaistus on upea!</p>
+        </article>
+        <article style="background: #f9f9f9; padding: 15px; border-radius: 5px;">
+            <p><strong>Laura:</strong> Hyvä hinta-laatusuhde, suosittelen kaikille pelaajille.</p>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-nav">
+        <a href="index.html">Etusivu</a> |
+        <a href="#">Tietoa meistä</a> |
+        <a href="#">Yhteystiedot</a>
+    </div>
+    <p>&copy; 2025 PixelZone. Kaikki oikeudet pidätetään.</p>
+</footer>
+
+</body>
+</html>
